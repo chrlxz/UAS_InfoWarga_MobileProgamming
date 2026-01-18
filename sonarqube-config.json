@@ -1,0 +1,61 @@
+{
+  "projectKey": "info_warga",
+  "projectName": "Info Warga Mobile App",
+  "projectVersion": "1.0.0",
+  "description": "Community information management mobile application built with Flutter",
+  "sourceEncoding": "UTF-8",
+  "sources": "lib",
+  "tests": "test,integration_test",
+  "exclusions": [
+    "**/*.g.dart",
+    "**/*.freezed.dart",
+    "**/generated_plugin_registrant.dart",
+    "**/*.pb.dart",
+    "**/*.pbenum.dart",
+    "**/*.pbgrpc.dart",
+    "**/*.pbjson.dart",
+    "build/**",
+    ".dart_tool/**",
+    "android/**",
+    "ios/**",
+    "linux/**",
+    "macos/**",
+    "windows/**",
+    "web/**"
+  ],
+  "coverageReportPaths": "coverage/lcov.info",
+  "testReportPaths": "test-results/",
+  "qualityGate": {
+    "name": "Custom Quality Gate for Flutter",
+    "conditions": [
+      {
+        "metric": "new_coverage",
+        "op": "LT",
+        "error": "80"
+      },
+      {
+        "metric": "new_duplicated_lines_density",
+        "op": "GT",
+        "error": "3"
+      },
+      {
+        "metric": "new_maintainability_rating",
+        "op": "GT",
+        "error": "1"
+      },
+      {
+        "metric": "new_reliability_rating",
+        "op": "GT",
+        "error": "1"
+      },
+      {
+        "metric": "new_security_rating",
+        "op": "GT",
+        "error": "1"
+      }
+    ]
+  },
+  "qualityProfiles": {
+    "dart": "Sonar way"
+  }
+}
